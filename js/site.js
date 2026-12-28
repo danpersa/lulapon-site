@@ -10,11 +10,11 @@
   /* ---------- The egg ---------- */
   const PROBLEMS = {
     head: { t: 'calm', habit: 'Write down 3 good things', says: 'Shh. Let’s give it three nice things to hold.', fill: '#3EC9A7', ink: '#1F8A70', d: 'M-7 7A5.5 5.5 0 0 1 -7 -4A7.5 7.5 0 0 1 7 -4A5.5 5.5 0 0 1 7 7Z' },
-    tired: { t: 'rested', habit: 'Get up at the same time', says: 'Not earlier. Just the same time each day.', fill: '#9D8DF1', ink: '#6F5FD0', d: 'M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z' },
+    tired: { t: 'rested', habit: 'Get up at your wake‑up time', says: 'Not earlier. Just the same time each day.', fill: '#9D8DF1', ink: '#6F5FD0', d: 'M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z' },
     piles: { t: 'clearmind', habit: 'Tidy up for 5 minutes', says: 'One corner. The rest can wait.', fill: '#FFF6D6', ink: '#B07A00', d: 'M0 -12L3.3 -4L11.5 -3.6L5 1.6L7.2 9.6L0 5L-7.2 9.6L-5 1.6L-11.5 -3.6L-3.3 -4Z' },
-    body: { t: 'sturdy', habit: 'Drink water after waking', says: 'You first. Then the coffee.', fill: '#7CC56C', ink: '#4B8F3C', d: 'M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z' },
-    alone: { t: 'warmth', habit: 'Send one kind message', says: 'Two words are enough. I’ll wait here.', fill: '#E86F9A', ink: '#B8436F', d: 'M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z' },
-    sit: { t: 'bounce', habit: 'Move fast for 1 minute', says: 'One minute. In socks is fine.', fill: 'none', ink: '#F0704A', width: 5.5, d: 'M-11 5Q-6 -11 0 4Q5 -9 11 5' }
+    body: { t: 'sturdy', habit: 'Drink water right after waking', says: 'You first. Then the coffee.', fill: '#7CC56C', ink: '#4B8F3C', d: 'M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z' },
+    alone: { t: 'warmth', habit: 'Send one check‑in message', says: 'Two words are enough. I’ll wait here.', fill: '#E86F9A', ink: '#B8436F', d: 'M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z' },
+    sit: { t: 'bounce', habit: 'Move fast for 1 minute, 3 times', says: 'One minute. In socks is fine.', fill: 'none', ink: '#F0704A', width: 5.5, d: 'M-11 5Q-6 -11 0 4Q5 -9 11 5' }
   };
   // Each of the three answers has six places of its own, so a new one never moves the others.
   const PLACES = [
@@ -134,7 +134,6 @@
     });
 
     $('[data-join-lead]').textContent = picks.length ? 'This is your egg, painted with what’s been a lot.' : 'Every egg is painted with what’s been a lot for somebody.';
-    for (const keep of $$('[data-keep]')) keep.textContent = picks.length ? 'your egg' : 'an egg';
   }
 
   for (const button of $$('[data-pick]')) {
@@ -191,7 +190,7 @@
   $('[data-test-mode]').hidden = !testing;
 
   const WORDS = {
-    empty: 'Type your email first, then we can keep an egg for you.',
+    empty: 'Type your email first, then we can keep a place for you.',
     address: 'That email looks unfinished. Is there an @ and a dot?',
     refusedAddress: 'Our mail service doesn’t know that address. Is there a typo in it?',
     offline: 'We can’t reach the wait list right now. Are you online? Your email is still here, so just try again.',
