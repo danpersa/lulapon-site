@@ -5,7 +5,7 @@ The landing page of Lulapon with its wait list. Plain HTML, CSS and a little Jav
 | File | What it is |
 |---|---|
 | `index.html` | The landing page |
-| `privacy.html`, `imprint.html` | Online as `/privacy` and `/imprint` |
+| `privacy.html` | Online as `/privacy` |
 | `confirmed.html` | Where people land after tapping the link in the confirmation email |
 | `css/site.css`, `js/site.js` | Everything about look and behaviour |
 | `fonts/` | Nunito (Latin letters, weights 700 to 900) with its licence |

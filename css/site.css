@@ -243,7 +243,7 @@ h1{max-width:900px;font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacin
 .foot nav{display:flex;flex-wrap:wrap;gap:0 24px}
 .foot nav a{display:inline-flex;align-items:center;min-height:44px}
 
-/* Privacy, Imprint and the page after confirming */
+/* Privacy and the page after confirming */
 .plain{background:#fff6e6}
 .plain .night{padding-bottom:44px}
 .plain .night .edge-wave{height:40px}
