@@ -7,7 +7,6 @@ The landing page of Lulapon with its wait list. Plain HTML, CSS and a little Jav
 | `index.html` | The landing page |
 | `privacy.html`, `imprint.html` | Online as `/privacy` and `/imprint` |
 | `confirmed.html` | Where people land after tapping the link in the confirmation email |
-| `test-answer.html` | Stands in for Brevo in test mode without JavaScript. Delete it when the form is turned on |
 | `css/site.css`, `js/site.js` | Everything about look and behaviour |
 | `fonts/` | Nunito (Latin letters, weights 700 to 900) with its licence |
 | `brevo/` | The confirmation email and how to set up Brevo |
@@ -29,14 +28,13 @@ Brevo's free plan sends **300 emails a day for everything together**: the app's 
 
 The wait list has a sender of its own and never uses the one that sends sign-in codes. See `brevo/setup.md`.
 
-## Turning the form on
+## The form
 
-The form is in **test mode** as long as its `action` isn't Brevo's address. A label says so, and nothing is sent. In test mode `wrong@…`, `offline@…` and `refused@…` show the three messages.
+It has been on since 28 December 2026: both forms in `index.html` send to the form `Website wait list` in Brevo. That address is public, not a key. What Brevo answers, and what "unsubscribe" does, is in `brevo/setup.md`.
 
-1. Set up and test Brevo as in `brevo/setup.md`.
-2. In `index.html`, put Brevo's form address into `action` of both forms. Compare the field names (`EMAIL`, `DEVICE[]`, `email_address_check`, `locale`) with the code Brevo shows.
-3. Check `meaningOf` in `js/site.js` against what Brevo really answers, above all for somebody who is already on the list: they get the same answer as everyone else.
-4. Delete `test-answer.html`, and run `python3 tools/check.py`.
+- To try the page without sending anything, change both `action`s to something else, such as `#`: **test mode**. A label says so, and `wrong@…`, `offline@…` and `refused@…` show the three messages. `tools/check.py` finds it if you forget to change it back.
+- A new form in Brevo has a new address: put it into both `action`s and compare the field names (`EMAIL`, `DEVICE[]`, `email_address_check`, `locale`).
+- The privacy page promises to delete addresses after **24 months**. Brevo doesn't do that by itself: the first ones are due in December 2028.
 
 ## Going online
 

@@ -214,7 +214,8 @@
     }
   }
 
-  // What Brevo said. Not yet seen from our own form: check each line with the test form (README).
+  // What Brevo says, as seen from our form (brevo/setup.md, "What Brevo answered").
+  // Somebody already on the list gets the same answer as everyone else, and the email again.
   function meaningOf(answer) {
     if (answer?.success === true) return 'joined';
     if (answer?.errors && 'EMAIL' in answer.errors) return 'refusedAddress';
