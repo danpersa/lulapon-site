@@ -257,6 +257,11 @@ h1{max-width:900px;font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacin
 .doc li+li{margin-top:8px}
 .doc b{font-weight:900}
 .doc address{font-style:normal}
+.tablewrap{margin-top:12px;overflow-x:auto}
+.doc table{border-collapse:collapse;width:100%;min-width:560px}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:2px solid #ead9b8}
+.doc th{font-weight:900}
+@media (max-width:640px){.doc table{min-width:0}.doc tr:first-child{display:none}.doc table,.doc tbody,.doc tr,.doc td{display:block}.doc tr{padding-block:12px;border-bottom:2px solid #ead9b8}.doc td{padding:0;border:0}.doc td+td{margin-top:4px}.doc td:nth-child(2)::before{content:"Why: ";font-weight:900}.doc td:nth-child(3)::before{content:"How long: ";font-weight:900}}
 .doc .todo{background:#fff1c9;color:inherit;border-radius:6px;padding:1px 6px}
 .plain .foot{border-top:2px solid #ead9b8}
 .confirmed{min-height:100vh;display:flex;flex-direction:column;background:linear-gradient(180deg,#ffe9ae 0%,#ffd98a 100%)}
