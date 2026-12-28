@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lulapon: lighter days start small</title>
+<meta name="description" content="A cozy self-care app for when your head is full and your energy isn’t. One small thing at a time, and someone in an egg is glad you did. Join the wait list.">
+<!-- Only our own files, and the form only to Brevo. The browser enforces it, so what people pick can't leave the page. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://*.sibforms.com; form-action 'self' https://*.sibforms.com; base-uri 'none'">
+<link rel="canonical" href="https://lulapon.com/">
+<meta name="theme-color" content="#14112E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lulapon">
+<meta property="og:url" content="https://lulapon.com/">
+<meta property="og:title" content="Lighter days start small">
+<meta property="og:description" content="What’s been a lot lately? Paint it on your egg, and be there when it hatches.">
+<meta property="og:image" content="https://lulapon.com/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A golden egg painted with clouds, moons and hearts glows on a hill at night. Lighter days start small.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+
+<!-- Drawings used more than once: the egg's shell, its marks and cracks, and the five mood flowers. -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+<defs>
+<radialGradient id="shell-gold" cx="38%" cy="30%" r="80%"><stop offset="0%" stop-color="#FFF6D6"/><stop offset="60%" stop-color="#FFE08A"/><stop offset="100%" stop-color="#F2B93B"/></radialGradient>
+<clipPath id="shell-clip"><path d="M100 18C140 18 168 82 168 130 168 176 138 204 100 204 62 204 32 176 32 130 32 82 60 18 100 18Z"/></clipPath>
+<path id="shell" d="M100 18C140 18 168 82 168 130 168 176 138 204 100 204 62 204 32 176 32 130 32 82 60 18 100 18Z"/>
+<path id="arrow" d="M4 12h15M13 6l6 6-6 6"/>
+</defs>
+<symbol id="mark-head" viewBox="-15 -15 30 30"><path d="M-7 7A5.5 5.5 0 0 1 -7 -4A7.5 7.5 0 0 1 7 -4A5.5 5.5 0 0 1 7 7Z" fill="#3EC9A7"/></symbol>
+<symbol id="mark-tired" viewBox="-15 -15 30 30"><path d="M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z" fill="#9D8DF1"/></symbol>
+<symbol id="mark-piles" viewBox="-15 -15 30 30"><path d="M0 -12L3.3 -4L11.5 -3.6L5 1.6L7.2 9.6L0 5L-7.2 9.6L-5 1.6L-11.5 -3.6L-3.3 -4Z" fill="#FFE9A6"/></symbol>
+<symbol id="mark-body" viewBox="-15 -15 30 30"><path d="M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z" fill="#7CC56C"/></symbol>
+<symbol id="mark-alone" viewBox="-15 -15 30 30"><path d="M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z" fill="#E86F9A"/></symbol>
+<symbol id="mark-sit" viewBox="-15 -15 30 30"><path d="M-11 5Q-6 -11 0 4Q5 -9 11 5" fill="none" stroke="#FF8A65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="stem-hard" viewBox="0 0 66 76" overflow="visible"><path d="M33 75C34 72 35 69 32 66" fill="none" stroke="#2E9E82" stroke-width="2.5" stroke-linecap="round"/><path transform="translate(5 16)" d="M28 51C22 50 18 46 18 42 23 42 28 46 28 51Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><g transform="translate(28 47) rotate(-30)"><g fill="#9E97E0" stroke="#5F56B8" stroke-width="1.3"><ellipse cx="0" cy="-16" rx="5.6" ry="7" transform="rotate(0)"/><ellipse cx="0" cy="-16" rx="5.6" ry="7" transform="rotate(72)"/><ellipse cx="0" cy="-16" rx="5.6" ry="7" transform="rotate(144)"/><ellipse cx="0" cy="-16" rx="5.6" ry="7" transform="rotate(216)"/><ellipse cx="0" cy="-16" rx="5.6" ry="7" transform="rotate(288)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#5F56B8" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8 17.5Q12 13.5 16 17.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="stem-low" viewBox="0 0 66 76" overflow="visible"><path d="M33 75C34 70 35 66 32 62" fill="none" stroke="#2E9E82" stroke-width="2.5" stroke-linecap="round"/><path transform="translate(5 16)" d="M28 51C22 50 18 46 18 42 23 42 28 46 28 51Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><g transform="translate(30 42) rotate(-14)"><g fill="#C7A5E6" stroke="#8B62BE" stroke-width="1.3"><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(0)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(60)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(120)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(180)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(240)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(300)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#8B62BE" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8.5 16.5Q12 14.5 15.5 16.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="stem-okay" viewBox="0 0 66 76" overflow="visible"><path d="M33 75V54" fill="none" stroke="#2E9E82" stroke-width="2.5" stroke-linecap="round"/><path transform="translate(5 16)" d="M28 51C22 50 18 46 18 42 23 42 28 46 28 51Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><path transform="translate(5 16)" d="M28 47C34 46 38 42 38 38 33 38 28 42 28 47Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><g transform="translate(33 38) rotate(0)"><g fill="#F5A9C4" stroke="#C9638C" stroke-width="1.3"><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(0)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(60)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(120)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(180)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(240)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(300)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#C9638C" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8.5 15.5H15.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="stem-good" viewBox="0 0 66 76" overflow="visible"><path d="M33 75V52" fill="none" stroke="#2E9E82" stroke-width="2.5" stroke-linecap="round"/><path transform="translate(5 16)" d="M28 51C22 50 18 46 18 42 23 42 28 46 28 51Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><path transform="translate(5 16)" d="M28 47C34 46 38 42 38 38 33 38 28 42 28 47Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><g transform="translate(33 35) rotate(0)"><g fill="#FFB98A" stroke="#D97A3A" stroke-width="1.3"><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(0)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(51.4)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(102.9)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(154.3)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(205.7)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(257.1)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(308.6)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#D97A3A" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8 14.5Q12 17.5 16 14.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="stem-great" viewBox="0 0 66 76" overflow="visible"><path d="M33 75V52" fill="none" stroke="#2E9E82" stroke-width="2.5" stroke-linecap="round"/><path transform="translate(5 16)" d="M28 51C22 50 18 46 18 42 23 42 28 46 28 51Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><path transform="translate(5 16)" d="M28 47C34 46 38 42 38 38 33 38 28 42 28 47Z" fill="#7EDCC4" stroke="#2E9E82" stroke-width="1.5" stroke-linejoin="round"/><g fill="#FFC53D" stroke="#E0A030" stroke-width=".6" stroke-linejoin="round"><path class="spark" d="M0 -4.5L1.1 -1.1 4.5 0 1.1 1.1 0 4.5 -1.1 1.1 -4.5 0 -1.1 -1.1Z" transform="translate(4 9)"/><path class="spark spark2" d="M0 -4.5L1.1 -1.1 4.5 0 1.1 1.1 0 4.5 -1.1 1.1 -4.5 0 -1.1 -1.1Z" transform="translate(62 6) scale(.8)"/><path class="spark spark3" d="M0 -4.5L1.1 -1.1 4.5 0 1.1 1.1 0 4.5 -1.1 1.1 -4.5 0 -1.1 -1.1Z" transform="translate(62 60) scale(.9)"/><path class="spark spark2" d="M0 -4.5L1.1 -1.1 4.5 0 1.1 1.1 0 4.5 -1.1 1.1 -4.5 0 -1.1 -1.1Z" transform="translate(4 62) scale(.7)"/></g><g transform="translate(33 33) rotate(0)"><g fill="#FFD166" stroke="#C99A2E" stroke-width="1.3"><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(0)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(45)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(90)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(135)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(180)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(225)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(270)"/><ellipse cx="0" cy="-19" rx="6" ry="10" transform="rotate(315)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#C99A2E" stroke-width="1.4"/><path d="M6.8 10.6Q8.6 8 10.4 10.6M13.6 10.6Q15.4 8 17.2 10.6" stroke="#1E293B" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M7.6 13.6Q12 20.6 16.4 13.6Z" stroke="#1E293B" stroke-width="1.6" fill="#1E293B" stroke-linejoin="round"/></g></g></symbol>
+<symbol id="head-low" viewBox="-26 -26 52 52" overflow="visible"><g transform="rotate(-14)"><g fill="#C7A5E6" stroke="#8B62BE" stroke-width="1.3"><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(0)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(60)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(120)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(180)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(240)"/><ellipse cx="0" cy="-17" rx="6" ry="8" transform="rotate(300)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#8B62BE" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8.5 16.5Q12 14.5 15.5 16.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="head-okay" viewBox="-26 -26 52 52" overflow="visible"><g transform="rotate(0)"><g fill="#F5A9C4" stroke="#C9638C" stroke-width="1.3"><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(0)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(60)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(120)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(180)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(240)"/><ellipse cx="0" cy="-18" rx="6.5" ry="9" transform="rotate(300)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#C9638C" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8.5 15.5H15.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+<symbol id="head-good" viewBox="-26 -26 52 52" overflow="visible"><g transform="rotate(0)"><g fill="#FFB98A" stroke="#D97A3A" stroke-width="1.3"><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(0)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(51.4)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(102.9)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(154.3)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(205.7)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(257.1)"/><ellipse cx="0" cy="-18.5" rx="6" ry="9.5" transform="rotate(308.6)"/></g><g transform="scale(1.481) translate(-12 -12)"><circle cx="12" cy="12" r="10.8" fill="#FFF6DC" stroke="#D97A3A" stroke-width="1.4"/><circle cx="8.6" cy="10" r="1.3" fill="#1E293B"/><circle cx="15.4" cy="10" r="1.3" fill="#1E293B"/><path d="M8 14.5Q12 17.5 16 14.5" stroke="#1E293B" stroke-width="1.8" fill="none" stroke-linecap="round"/></g></g></symbol>
+</svg>
+
+<!-- Night: the first question -->
+<div class="night dark">
+<svg class="stars" aria-hidden="true" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMin slice"><g fill="#FFF1B8"><circle cx="70" cy="150" r="3"/><circle class="tw" cx="150" cy="330" r="4"/><circle cx="250" cy="90" r="2.5"/><circle cx="110" cy="520" r="2.5"/><circle class="tw" cx="470" cy="96" r="3"/><circle cx="730" cy="90" r="3"/><circle cx="960" cy="110" r="2.5"/><circle class="tw" cx="1060" cy="260" r="4"/><circle cx="1140" cy="140" r="3"/><circle cx="1010" cy="450" r="2.5"/><circle cx="1130" cy="500" r="3"/><circle class="tw" cx="250" cy="470" r="3"/></g></svg>
+
+<header class="top wrap">
+<div class="logo"><svg width="36" height="40" viewBox="0 0 200 220" aria-hidden="true"><use href="#shell" fill="url(#shell-gold)" stroke="#C98A10" stroke-width="3.5"/><ellipse cx="76" cy="64" rx="14" ry="9" transform="rotate(-30 76 64)" fill="#FFF" opacity=".6"/><circle cx="128" cy="110" r="9" fill="#7EDCC4" opacity=".75"/><circle cx="70" cy="140" r="7" fill="#9D8DF1" opacity=".6"/><circle cx="118" cy="168" r="6" fill="#FF8A65" opacity=".6"/><circle cx="86" cy="100" r="5" fill="#E86F9A" opacity=".55"/></svg>Lulapon</div>
+<a class="pillbtn" href="#join">Join the wait list</a>
+</header>
+
+<main class="hero">
+<div class="wrap hero-words">
+<h1>Lighter days start small</h1>
+<p class="lead">Lulapon is a cozy self-care app for when your head is full and your energy isn’t. You do one small thing at a time, and someone in an egg is glad you did.</p>
+
+<form class="join-form" data-waitlist action="test-answer.html" method="post">
+<label for="email-top">Be one of the first to hatch one</label>
+<div class="row">
+<input class="field" id="email-top" name="EMAIL" type="email" autocomplete="email" placeholder="Your email" required aria-describedby="note-top">
+<fieldset class="devices"><legend>Where should it hatch? <span>(if you like)</span></legend>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="Android"><span>Android</span></label>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="Mac"><span>Mac</span></label>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="iPhone or iPad"><span>iPhone or iPad (not yet)</span></label>
+</fieldset>
+<button class="btn btn-mint" type="submit">Join the wait list</button>
+</div>
+<p class="note" id="note-top"><span data-note aria-live="polite">We only write about testing Lulapon. You can leave the list any time.</span> <a href="privacy.html">Privacy</a></p>
+<div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></div>
+<input type="hidden" name="locale" value="en">
+</form>
+<div class="card joined dark" data-joined hidden>
+<svg class="egg" data-egg="mine" data-when-painted width="88" height="97" viewBox="0 0 200 220" aria-hidden="true" hidden><use href="#shell" fill="url(#shell-gold)"/><g clip-path="url(#shell-clip)" data-spots></g><use href="#shell" class="edge"/><ellipse class="shine" cx="76" cy="64" rx="14" ry="9" transform="rotate(-30 76 64)"/><path class="crack-light" data-crack/><path class="crack-line" data-crack/></svg>
+<h2 tabindex="-1">Almost there! Check your inbox</h2>
+<p>Tap the link we send to <span data-email></span> and we’ll keep <span data-keep>an egg</span> for you.</p>
+</div>
+</div>
+
+<section class="try dark" aria-label="Try it: what’s been a lot lately?">
+<svg class="hills" aria-hidden="true" viewBox="0 0 1440 240" preserveAspectRatio="none"><path d="M0 130C240 84 470 10 720 10 970 10 1200 84 1440 122V240H0Z" fill="#2E5238"/><path d="M0 206C300 150 520 138 760 150 1010 162 1240 198 1440 186V241H0Z" fill="#23432D"/></svg>
+<div class="ground" aria-hidden="true"></div>
+<svg class="edge-wave" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 40C260 4 520 12 760 34 1000 56 1220 52 1440 24V61H0Z" fill="#14112E"/></svg>
+<div class="wrap try-inner">
+<div class="say"><div class="say-bubble is-big" aria-live="polite" data-says>What’s been a lot lately?</div></div>
+<div class="stage">
+<div class="glow" aria-hidden="true"></div>
+<div class="shadow" aria-hidden="true"></div>
+<button type="button" class="knock" aria-label="Knock on the egg" data-knock disabled><span class="wob" data-big-egg><svg class="egg" data-egg="mine" width="230" height="253" viewBox="0 0 200 220" aria-hidden="true"><use href="#shell" fill="url(#shell-gold)"/><g clip-path="url(#shell-clip)" data-spots></g><use href="#shell" class="edge"/><ellipse class="shine" cx="76" cy="64" rx="14" ry="9" transform="rotate(-30 76 64)"/><path class="crack-light" data-crack/><path class="crack-line" data-crack/></svg></span></button>
+</div>
+<div class="picks" role="group" aria-label="What’s been a lot lately?">
+<button type="button" class="pick t-calm" data-pick="head" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-head"/></svg></span>My head never stops</button>
+<button type="button" class="pick t-rested" data-pick="tired" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-tired"/></svg></span>I’m always tired</button>
+<button type="button" class="pick t-clearmind" data-pick="piles" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-piles"/></svg></span>Everything piles up</button>
+<button type="button" class="pick t-sturdy" data-pick="body" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-body"/></svg></span>My body comes last</button>
+<button type="button" class="pick t-warmth" data-pick="alone" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-alone"/></svg></span>I feel a bit alone</button>
+<button type="button" class="pick t-bounce" data-pick="sit" aria-pressed="false" disabled><span class="ic"><svg width="30" height="30" aria-hidden="true"><use href="#mark-sit"/></svg></span>I sit all day</button>
+</div>
+<div class="small-things">
+<p class="hint" data-hint>Pick up to three. Each one paints its own spots on your egg, and gets one small thing to start with.</p>
+<noscript><p class="hint">(Painting the egg needs JavaScript. The wait list works without it.)</p></noscript>
+<p class="small-title" data-small-title hidden></p>
+<div class="habits" data-habits hidden></div>
+</div>
+</div>
+</section>
+</main>
+</div>
+
+<!-- Before dawn: no words for it -->
+<section class="words dark" aria-labelledby="words-h">
+<div class="wrap pair words-pair">
+<div class="text">
+<h2 id="words-h">No words for it?<br>Pick a flower</h2>
+<p>Some days “How are you?” is a hard question. So there are five flowers. One tap and you’ve said it.</p>
+<p>Hard is as welcome as Great, and every flower counts the same. They’re only for you.</p>
+</div>
+<div class="card light mood-card">
+<h3 id="mood-h">How’s your day so far?</h3>
+<div class="flowers" role="group" aria-labelledby="mood-h">
+<button type="button" class="flower" data-mood="0" aria-pressed="false" disabled><svg class="stem" aria-hidden="true"><use href="#stem-hard"/></svg>Hard</button>
+<button type="button" class="flower" data-mood="1" aria-pressed="false" disabled><svg class="stem" aria-hidden="true"><use href="#stem-low"/></svg>Low</button>
+<button type="button" class="flower" data-mood="2" aria-pressed="false" disabled><svg class="stem" aria-hidden="true"><use href="#stem-okay"/></svg>Okay</button>
+<button type="button" class="flower" data-mood="3" aria-pressed="true" disabled><svg class="stem" aria-hidden="true"><use href="#stem-good"/></svg>Good</button>
+<button type="button" class="flower" data-mood="4" aria-pressed="false" disabled><svg class="stem" aria-hidden="true"><use href="#stem-great"/></svg>Great</button>
+</div>
+<div class="answer"><span class="wob"><svg class="egg" data-egg="mine" data-cracks="1" width="72" height="79" viewBox="0 0 200 220" aria-hidden="true"><use href="#shell" fill="url(#shell-gold)"/><g clip-path="url(#shell-clip)" data-spots></g><use href="#shell" class="edge"/><ellipse class="shine" cx="76" cy="64" rx="14" ry="9" transform="rotate(-30 76 64)"/><path class="crack-light" data-crack/><path class="crack-line" data-crack d="M33 124l14 -8 11 10 13 -11"/></svg></span><div class="bubble" aria-live="polite" data-mood-says>Oh, nice! It’s getting cozy in here.</div></div>
+</div>
+</div>
+<div class="meadow light">
+<svg class="meadow-hills" aria-hidden="true" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 60C240 20 470 14 720 14 970 14 1200 24 1440 54V220H0Z" fill="#A8DC93"/><path d="M0 186C260 158 520 164 760 184 1000 204 1220 200 1440 172V221H0Z" fill="#FFD9B4"/></svg>
+<div class="wrap meadow-inner">
+<div class="week" role="img" data-week aria-label="A week of flowers. Mon: Okay, Tue: Low, Wed: Hard, Thu: Okay, Fri: Good, Sat: Great, today: Good">
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-okay"/></svg><span>Mon</span></div>
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-low"/></svg><span>Tue</span></div>
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-hard"/></svg><span>Wed</span></div>
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-okay"/></svg><span>Thu</span></div>
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-good"/></svg><span>Fri</span></div>
+<div class="day"><svg class="stem" aria-hidden="true"><use href="#stem-great"/></svg><span>Sat</span></div>
+<div class="day today"><svg class="stem" aria-hidden="true" data-today><use href="#stem-good"/></svg><span>Today</span></div>
+</div>
+<p>Your flower joins the week, whatever it looks like.</p>
+</div>
+</div>
+</section>
+
+<!-- Dawn: what helps -->
+<section class="helps" aria-labelledby="helps-h">
+<div class="wrap pair helps-pair">
+<div class="card helps-card">
+<h3>What helps you</h3>
+<ul>
+<li><div class="what"><p>Write down 3 good things</p><p class="lift">About a step lighter</p></div><div class="change" role="img" aria-label="Days without: Okay. Days with: Good."><span><svg class="head" aria-hidden="true"><use href="#head-okay"/></svg>without</span><svg class="arrow" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg><span><svg class="head" aria-hidden="true"><use href="#head-good"/></svg>with</span></div></li>
+<li><div class="what"><p>A few slow breaths</p><p class="lift">Half a step lighter</p></div><div class="change" role="img" aria-label="Days without: Low. Days with: Okay."><span><svg class="head" aria-hidden="true"><use href="#head-low"/></svg>without</span><svg class="arrow" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg><span><svg class="head" aria-hidden="true"><use href="#head-okay"/></svg>with</span></div></li>
+<li><div class="what"><p>Get up at the same time</p><p class="lift">About a step lighter</p></div><div class="change" role="img" aria-label="Days without: Okay. Days with: Good."><span><svg class="head" aria-hidden="true"><use href="#head-okay"/></svg>without</span><svg class="arrow" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg><span><svg class="head" aria-hidden="true"><use href="#head-good"/></svg>with</span></div></li>
+</ul>
+<p class="example">An example. Yours will look different.</p>
+</div>
+<div class="text">
+<h2 id="helps-h">Not sure what helps?<br>Ask your flowers</h2>
+<p>Everyone has advice. Lulapon looks at your own days instead: which flowers you picked, and what you did around them.</p>
+<p>After a few weeks you see which small things go with your lighter days, so you can keep those and let the rest go.</p>
+</div>
+</div>
+</section>
+
+<!-- Morning: missed days -->
+<section class="missed" aria-labelledby="missed-h">
+<div class="wrap pair">
+<div class="text">
+<h2 id="missed-h">Missed a week?<br>It’s all still here</h2>
+<p>A habit app is easy to love until the first bad week. Here, whatever has grown stays grown, and nobody tells you off for being away.</p>
+<p>And when a day turns out heavy, one tap makes the whole app quieter.</p>
+</div>
+<div class="card gentle-card">
+<h3 aria-live="polite" data-gentle="It’s a gentle day">Make today a gentle day?</h3>
+<ul>
+<li><span class="tile"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10Z"/></svg></span><span data-gentle="All quiet until tomorrow">Reminders go quiet until tomorrow</span></li>
+<li><span class="tile"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/></svg></span><span data-gentle="Just one thing, if you like">One small thing at a time</span></li>
+<li><span class="tile"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15 3 12 3 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 2.5C21 12 18 15 12 20Z"/></svg></span><span data-gentle="Resting counts too">Resting counts</span></li>
+</ul>
+<button type="button" class="btn btn-gentle" data-gentle-btn data-gentle="Back to a normal day" disabled>Yes, go gentle</button>
+</div>
+</div>
+</section>
+
+<!-- Sunrise: wait list -->
+<section class="join" id="join" aria-labelledby="join-h">
+<div class="sun" aria-hidden="true"><svg class="rays" viewBox="-1200 -1200 2400 2400"><g fill="#FFF" opacity=".34"><path d="M0 0L-150 -1200H150Z"/><path d="M0 0L-150 -1200H150Z" transform="rotate(30)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(60)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(90)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(120)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(150)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(180)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(210)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(240)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(270)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(300)"/><path d="M0 0L-150 -1200H150Z" transform="rotate(330)"/></g></svg></div>
+<svg class="join-hills" aria-hidden="true" viewBox="0 0 1440 260" preserveAspectRatio="none"><path d="M0 110C240 60 520 40 760 40 1000 40 1240 20 1440 60V260H0Z" fill="#B5E3A0"/><path d="M0 170C240 120 500 130 760 160 1020 180 1240 110 1440 140V260H0Z" fill="#8FD07D"/></svg>
+<div class="wrap join-pair">
+<div class="join-words">
+<h2 id="join-h">Be there when it hatches</h2>
+<p class="text-p"><span data-join-lead>Every egg is painted with what’s been a lot for somebody.</span> Someone’s waiting inside, and we’re not saying who.</p>
+<p class="text-p">Lulapon isn’t out yet, so we’re looking for people to live with it for a while and tell us what feels good and what doesn’t.</p>
+<form class="join-form" data-waitlist action="test-answer.html" method="post">
+<label for="email-end">Your email</label>
+<div class="row">
+<input class="field" id="email-end" name="EMAIL" type="email" autocomplete="email" required aria-describedby="note-end">
+<fieldset class="devices"><legend>Where should it hatch? <span>(if you like)</span></legend>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="Android"><span>Android</span></label>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="Mac"><span>Mac</span></label>
+<label class="chip"><input type="checkbox" name="DEVICE[]" value="iPhone or iPad"><span>iPhone or iPad (not yet)</span></label>
+</fieldset>
+<button class="btn btn-mint" type="submit">Join the wait list</button>
+</div>
+<p class="note" id="note-end"><span data-note aria-live="polite">We only write about testing Lulapon. You can leave the list any time.</span> <a href="privacy.html">Privacy</a></p>
+<div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></div>
+<input type="hidden" name="locale" value="en">
+</form>
+<div class="card joined" data-joined hidden>
+<h3 tabindex="-1">Almost there! Check your inbox</h3>
+<p>Tap the link we send to <span data-email></span> and we’ll keep <span data-keep>an egg</span> for you.</p>
+</div>
+<ol class="steps">
+<li><b>1</b><span>Confirm your email, so we know it’s you.</span></li>
+<li><b>2</b><span>We hand out eggs in small groups, starting [MONTH].</span></li>
+<li><b>3</b><span>Yours hatches on your Android phone or Mac.</span></li>
+</ol>
+</div>
+<div class="join-egg"><div class="nest"><div class="shadow" aria-hidden="true"></div><div class="wob"><svg class="egg" data-egg="some" data-cracks="3" width="300" height="330" viewBox="0 0 200 220" role="img" aria-label="Your painted egg at sunrise, with light shining through a long crack"><use href="#shell" fill="url(#shell-gold)"/><g clip-path="url(#shell-clip)" data-spots><g transform="translate(118 90) rotate(-22) scale(1.08)"><path d="M-7 7A5.5 5.5 0 0 1 -7 -4A7.5 7.5 0 0 1 7 -4A5.5 5.5 0 0 1 7 7Z" fill="#3EC9A7" stroke="#1F8A70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(80 143) rotate(15) scale(1.08)"><path d="M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z" fill="#E86F9A" stroke="#B8436F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(57 62) rotate(8) scale(1.08)"><path d="M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z" fill="#7CC56C" stroke="#4B8F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(154 160) rotate(1) scale(1.08)"><path d="M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z" fill="#9D8DF1" stroke="#6F5FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(119 30) rotate(-6) scale(1.08)"><path d="M-11 5Q-6 -11 0 4Q5 -9 11 5" fill="none" stroke="#F0704A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(89 192) rotate(-13) scale(1.08)"><path d="M0 -12L3.3 -4L11.5 -3.6L5 1.6L7.2 9.6L0 5L-7.2 9.6L-5 1.6L-11.5 -3.6L-3.3 -4Z" fill="#FFF6D6" stroke="#B07A00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(44 99) rotate(-20) scale(1.08)"><path d="M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z" fill="#7CC56C" stroke="#4B8F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(118 126) rotate(17) scale(1.08)"><path d="M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z" fill="#9D8DF1" stroke="#6F5FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(154 92) rotate(10) scale(1.08)"><path d="M-11 5Q-6 -11 0 4Q5 -9 11 5" fill="none" stroke="#F0704A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(96 63) rotate(3) scale(1.08)"><path d="M0 -12L3.3 -4L11.5 -3.6L5 1.6L7.2 9.6L0 5L-7.2 9.6L-5 1.6L-11.5 -3.6L-3.3 -4Z" fill="#FFF6D6" stroke="#B07A00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(53 175) rotate(-4) scale(1.08)"><path d="M-7 7A5.5 5.5 0 0 1 -7 -4A7.5 7.5 0 0 1 7 -4A5.5 5.5 0 0 1 7 7Z" fill="#3EC9A7" stroke="#1F8A70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(130 192) rotate(-11) scale(1.08)"><path d="M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z" fill="#E86F9A" stroke="#B8436F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(82 103) rotate(-18) scale(1.08)"><path d="M-11 5Q-6 -11 0 4Q5 -9 11 5" fill="none" stroke="#F0704A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(159 126) rotate(19) scale(1.08)"><path d="M0 -12L3.3 -4L11.5 -3.6L5 1.6L7.2 9.6L0 5L-7.2 9.6L-5 1.6L-11.5 -3.6L-3.3 -4Z" fill="#FFF6D6" stroke="#B07A00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(41 138) rotate(12) scale(1.08)"><path d="M-7 7A5.5 5.5 0 0 1 -7 -4A7.5 7.5 0 0 1 7 -4A5.5 5.5 0 0 1 7 7Z" fill="#3EC9A7" stroke="#1F8A70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(142 60) rotate(5) scale(1.08)"><path d="M0 10C-8 4 -11 0 -11 -4A5.7 5.7 0 0 1 0 -7A5.7 5.7 0 0 1 11 -4C11 0 8 4 0 10Z" fill="#E86F9A" stroke="#B8436F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(113 161) rotate(-2) scale(1.08)"><path d="M-10 9C-12 -5 1 -12 11 -10C12 2 4 11 -10 9Z" fill="#7CC56C" stroke="#4B8F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(79 31) rotate(-9) scale(1.08)"><path d="M4 -10A11 11 0 1 0 10 5A9 9 0 0 1 4 -10Z" fill="#9D8DF1" stroke="#6F5FD0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g></g><use href="#shell" class="edge"/><ellipse class="shine" cx="76" cy="64" rx="14" ry="9" transform="rotate(-30 76 64)"/><path class="crack-light on" data-crack d="M33 124l14 -8 11 10 13 -11 13 11 13 -12 13 11 13 -10 13 9 12 -8 13 8 6 -4"/><path class="crack-line" data-crack d="M33 124l14 -8 11 10 13 -11 13 11 13 -12 13 11 13 -10 13 9 12 -8 13 8 6 -4"/></svg></div></div></div>
+</div>
+<footer class="wrap foot">
+<span class="foot-name">Lulapon</span>
+<nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="imprint.html">Imprint</a><a href="mailto:support@lulapon.com">support@lulapon.com</a></nav>
+</footer>
+</section>
+
+<p class="test-mode" data-test-mode>Test mode: this form sends nothing</p>
+</body>
+</html>
