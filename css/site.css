@@ -130,7 +130,7 @@ h1{max-width:900px;font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacin
 .glow{position:absolute;left:50%;top:50%;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:radial-gradient(circle,rgba(255,209,102,.8) 0%,rgba(255,190,90,.32) 38%,rgba(255,180,90,0) 68%);opacity:.5;transition:opacity .8s;pointer-events:none}
 .stage[data-warm="1"] .glow{opacity:.7}.stage[data-warm="2"] .glow{opacity:.86}.stage[data-warm="3"] .glow{opacity:1}
 .stage .shadow{position:absolute;left:50%;bottom:6px;width:160px;height:22px;margin-left:-80px;border-radius:50%;background:rgba(8,20,14,.45)}
-.knock{position:relative;width:230px;height:253px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
+.knock{position:relative;width:230px;height:253px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .picks{position:relative;width:100%;max-width:1020px;margin-top:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(max(150px,30%),1fr));gap:12px}
 @media(max-width:359px){.picks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .pick{display:flex;align-items:center;gap:clamp(10px,1.2vw,14px);min-height:68px;padding:8px 10px;border:0;border-radius:22px;background:var(--surface);color:var(--ink);font-weight:900;font-size:17px;line-height:1.2;text-align:left;cursor:pointer;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
