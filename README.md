@@ -9,6 +9,7 @@ The landing page of Lulapon with its wait list. Plain HTML, CSS and a little Jav
 | `terms.html` | Online as `/terms`: the app and its subscription |
 | `confirmed.html` | Where people land after tapping the link in the confirmation email |
 | `css/site.css`, `js/site.js` | Everything about look and behaviour |
+| `img/email-egg.png` | The egg in the app's emails (sign-in codes and notices). Emails already sent load it from here: never move or delete it |
 | `fonts/` | Nunito (Latin letters, weights 700 to 900) with its licence |
 | `brevo/` | The confirmation email and how to set up Brevo |
 | `tools/check.py` | Finds what must not go online. Run it before every push |
